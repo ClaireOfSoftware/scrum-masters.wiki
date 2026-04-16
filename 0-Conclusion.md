@@ -22,4 +22,4 @@ _3. take a look into the project-board of Nebula Xplorer and give feedback (comp
 
 _4. Approach Bijlmerchronicles in the next stand-up to adress their absence on thursdays and attempt to find a solution without including other parties_
 
-_5. Discuss arranging assigned seating with teaachers_
+_5. Discuss arranging assigned seating with teachers_
