@@ -4,10 +4,16 @@ New students joined the agency (mainly CMD students) The CMD students don't know
 ### Conclusion 16/04
 A few new students still struggle to find their purpose in the project. Today I helped those who needed to find something to do within the team. Ilyas will be joining the scrum-master team and got an introduction to see how scrum-mastering works during the online stand-ups. Since we worked with a schedule for the first time, it worked quite well since I don't waste time trying to reach everyone and everyone has a clear expected time they have to show up. Every team needed around 10 minutes to complete each daily stand-up as I had planned, we will add 5 minutes between every stand-up as a break to reflect in case it's needed. 
 
-One team had problems with ordening the project-board. I took a look into it and gave them a feedback that might help them structuring it better: https://github.com/fdnd-agency/nebulaxplorer/issues/385
+Bijlmerchronicles rarely shows up during the online daily stand-ups. 
+
+Nebula Xplorer has difficulty structuring their project-board.
 
 **_To do:_**
 
 _1. Clone the repository and give Ilyas access to edit (completed)_
 
-_2. Adjust the schedule with 5 minutes between each team_
+_2. Adjust the schedule with 5 minutes between each team (completed)_
+
+_3. take a look into the project-board of Nebula Xplorer and give feedback (completed: https://github.com/fdnd-agency/nebulaxplorer/issues/385)_
+
+_4. Approach Bijlmerchronicles in the next stand-up to adress their absence on thursdays and attempt to find a solution without including other parties_
