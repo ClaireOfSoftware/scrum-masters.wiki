@@ -4,9 +4,9 @@ New students joined the agency (mainly CMD students) The CMD students don't know
 ### Conclusion 16/04
 A few new students still struggle to find their purpose in the project. Today I helped those who needed to find something to do within the team. Ilyas will be joining the scrum-master team and got an introduction to see how scrum-mastering works during the online stand-ups. Since we worked with a schedule for the first time, it worked quite well since I don't waste time trying to reach everyone and everyone has a clear expected time they have to show up. Every team needed around 10 minutes to complete each daily stand-up as I had planned, we will add 5 minutes between every stand-up as a break to reflect in case it's needed. 
 
-Bijlmerchronicles rarely shows up during the online daily stand-ups. 
+Bijlmerchronicles: rarely shows up during the online daily stand-ups. 
 
-Nebula Xplorer has difficulty structuring their project-board.
+Nebula Xplorer: has difficulty structuring their project-board.
 
 **_To do:_**
 
