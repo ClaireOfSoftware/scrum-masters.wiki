@@ -21,3 +21,5 @@ _2. Adjust the schedule with 5 minutes between each team (completed)_
 _3. take a look into the project-board of Nebula Xplorer and give feedback (completed: https://github.com/fdnd-agency/nebulaxplorer/issues/385)_
 
 _4. Approach Bijlmerchronicles in the next stand-up to adress their absence on thursdays and attempt to find a solution without including other parties_
+
+_5. Discuss arranging assigned seating with teaachers_
