@@ -23,3 +23,21 @@ _3. take a look into the project-board of Nebula Xplorer and give feedback (comp
 _4. Approach Bijlmerchronicles in the next stand-up to adress their absence on thursdays and attempt to find a solution without including other parties_
 
 _5. Discuss arranging assigned seating with teachers_
+
+
+
+### Conclusion 16/04
+There has been a change between te teams. One quit and another joined another team. More CMD students are getting the hang of it. 
+
+Bijlmerchronicles: didn't show up again, will have to speak with them on monday. 
+
+Nebula Xplorer: is working on their project-board to get more structure. 
+
+Toolgankelijk: has to work with poker-planning
+
+
+**_To do:_**
+
+_1. Approach Bijlmerchronicles in next monday to adress their absence on thursdays and attempt to find a solution without including other parties
+
+_2. Advise Toolgankelijk to use poker-planning (completed)_
