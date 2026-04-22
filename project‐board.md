@@ -18,3 +18,7 @@ Bad: Poker-plan the user stories instead of the tasks.
 4. FDND Component Library
 Good: Good description for the EPIC.
 Bad: Does not contain most project-board guidelines since it's a new project and needs to start-up.
+
+5. FootGard
+Good: Columns and naming
+Bad: Poker plan the user stories, not everything. Use caps in the naming, sometimes you use epic, other times you use EPIC.  
