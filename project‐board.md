@@ -14,5 +14,5 @@ Good: Overall looks good.
 Bad: Poker-plan the user stories instead of the tasks.
 
 4. FDND
-Good: Good description for the EPIC
-Bad: Does not contain most project-board guidelines since it's a new project and needs to start up.
+Good: Good description for the EPIC.
+Bad: Does not contain most project-board guidelines since it's a new project and needs to start-up.
