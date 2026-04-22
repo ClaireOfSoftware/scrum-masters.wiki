@@ -22,3 +22,8 @@ Bad: Does not contain most project-board guidelines since it's a new project and
 5. FootGard
 Good: Columns and naming
 Bad: Poker plan the user stories, not everything. Use caps in the naming, sometimes you use epic, other times you use EPIC.  
+
+
+6. Nebula Xplorer
+Good: Looks better than before with the description
+Bad: Still needs to get the order right epics > user stories > tasks
