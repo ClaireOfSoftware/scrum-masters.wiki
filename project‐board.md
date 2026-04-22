@@ -27,3 +27,8 @@ Bad: Poker plan the user stories, not everything. Use caps in the naming, someti
 6. Nebula Xplorer
 Good: Looks better than before with the description
 Bad: Still needs to get the order right epics > user stories > tasks
+
+
+7. Toolgankelijk
+Good: Status of issues are well
+Bad: Messy, dashboard does not contain the agreements at all. No epic column. 
