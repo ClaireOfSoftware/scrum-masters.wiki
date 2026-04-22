@@ -45,6 +45,6 @@ _2. Advise Toolgankelijk to use poker-planning (completed)_
 
 ### Conclusion 22/04
 
-We found some communication issues within some Teams not knowing where their teammates are and not using the presence channel. Most of the Teams still don't allign with the project-board agreements. 
+We found some communication issues within some Teams not knowing where their teammates are and not using the presence channel. Most of the Teams still don't align with the project-board agreements. 
 
 Bijlmer Chronicles: we called them out on their absence and said they have to be there tomorrow or else we will need to involve the teachers. Johan he's Teams doesn't work.
