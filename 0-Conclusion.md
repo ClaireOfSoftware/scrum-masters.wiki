@@ -41,3 +41,13 @@ Toolgankelijk: has to work with poker-planning
 _1. Approach Bijlmerchronicles in next monday to adress their absence on thursdays and attempt to find a solution without including other parties
 
 _2. Advise Toolgankelijk to use poker-planning (completed)_
+
+
+
+
+
+
+
+NEW 
+
+Bijlmer Chronicles: communication isn't going that well outside personal contact. Johan he's Teams doesn't work.
