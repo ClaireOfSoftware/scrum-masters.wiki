@@ -49,8 +49,16 @@ We found some communication issues within some Teams not knowing where their tea
 
 Bijlmer Chronicles: we called them out on their absence and said they have to be there tomorrow or else we will need to involve the teachers. Johan he's Teams doesn't work.
 
+1. Half of the agency is struggling to focus on their work. Speak with Justus to try to come with a solution (COMPLETED)
+
 
 
 ### Conclusion 23/04
 
-Gather everyone with Teams problems to try solve them not seeing the call.
+There are multiple people that can't find or have acces to the Teams channel causing them not to join the stand-ups. We'll have to find out if we can solve this or include the teachers. 
+
+BijlmerChronicles: Team is not taking responsibility. Alun did show up at the daily stand-up. Rick didn't join the call. They have no clear communication with their teammate Mehmet. And Johan has no access to teams. They communicate over Instagram with each other. They did not take our warning seriously. That's why we'll involve teachers to look into this problem. 
+
+1. Gather everyone with Teams problems to try solve them not seeing the call.
+2. Talk with teachers about BijlmerChronicles. 
+3. After speaking with Justus, we have the abbility to change the table setting to improve the work environment. 
