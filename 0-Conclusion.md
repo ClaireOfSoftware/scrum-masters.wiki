@@ -62,3 +62,11 @@ BijlmerChronicles: Team is not taking responsibility. Alun did show up at the da
 1. Gather everyone with Teams problems to try solve them not seeing the call.
 2. Talk with teachers about BijlmerChronicles. 
 3. After speaking with Justus, we have the abbility to change the table setting to improve the work environment. 
+
+
+
+### Conclusion 24/04
+
+The standups itself went fine. Quite a few people weren't at the standup and they didn't let us know.  
+
+1. Tell people to use the precense channel.
