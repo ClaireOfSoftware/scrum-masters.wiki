@@ -51,8 +51,8 @@ Good: They follow most of FDND conventions
 Bad: Poker-plan the user stories instead of the tasks and epics
 
 4. FDND Component Library
-Good: 
-Bad: 
+Good: Following FDND template
+Bad: still in a progress
 
 5. FootGard
 Good: 
