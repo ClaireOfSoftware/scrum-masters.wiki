@@ -63,5 +63,5 @@ Good: following all FDND template
 Bad: work is progress
 
 7. Toolgankelijk
-Good: 
-Bad: 
+Good: Looks better, using poker planning, better description and the right order epic > user story > tasks
+Bad: Not all issues follow the above
