@@ -32,3 +32,36 @@ Bad: Still needs to get the order right epics > user stories > tasks
 7. Toolgankelijk
 Good: Status of issues are well
 Bad: Messy, dashboard does not contain the agreements at all. No epic column. 
+
+
+
+**Wednesday 06/05**
+
+1. AdConnect & KNMI Air Pollution Africa
+Good: They follow most of FDND conventions
+Bad: Poker planning, long naming of user story
+
+
+2. BijlmerChronicles
+Good: 
+Bad: 
+
+3. Digital Proof Empowerment
+Good: 
+Bad: 
+
+4. FDND Component Library
+Good: 
+Bad: 
+
+5. FootGard
+Good: 
+Bad: 
+
+6. Nebula Xplorer
+Good: 
+Bad: 
+
+7. Toolgankelijk
+Good: 
+Bad: 
