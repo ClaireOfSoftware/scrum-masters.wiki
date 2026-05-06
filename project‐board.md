@@ -43,12 +43,12 @@ Bad: Poker planning, long naming of user story
 
 
 2. BijlmerChronicles
-Good: 
-Bad: 
+Good: Didn't show up
+Bad: Didn't show up
 
 3. Digital Proof Empowerment
-Good: 
-Bad: 
+Good: They follow most of FDND conventions
+Bad: Poker-plan the user stories instead of the tasks and epics
 
 4. FDND Component Library
 Good: 
