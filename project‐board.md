@@ -59,8 +59,8 @@ Good: Following templates
 Bad: Description of epics, user stories are in epics. And the order of epics > user stories > tasks aren't right
 
 6. Nebula Xplorer
-Good: 
-Bad: 
+Good: following all FDND template
+Bad: work is progress
 
 7. Toolgankelijk
 Good: 
