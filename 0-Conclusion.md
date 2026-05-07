@@ -70,3 +70,13 @@ BijlmerChronicles: Team is not taking responsibility. Alun did show up at the da
 The standups itself went fine. Quite a few people weren't at the standup and they didn't let us know.  
 
 1. Tell people to use the precense channel.
+
+
+### Conclusion 06/05
+
+The standups went well, however not all teams showed up. 
+
+
+### Conclusion 07/05
+
+Standups went well. Half the team of BijlmerChronicles showed up which is an improvement. 
