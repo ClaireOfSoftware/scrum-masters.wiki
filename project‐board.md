@@ -65,3 +65,10 @@ Bad: work is progress
 7. Toolgankelijk
 Good: Looks better, using poker planning, better description and the right order epic > user story > tasks
 Bad: Not all issues follow the above
+
+
+**Wednesday 06/05**
+
+5. FootGard
+Good: Improved EPIC descriptions
+Bad: Still need to sort out the order of epics > user stories > tasks
