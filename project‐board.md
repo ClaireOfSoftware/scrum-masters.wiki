@@ -68,7 +68,30 @@ Bad: Not all issues follow the above
 
 
 **Wednesday 13/05**
+1. AdConnect
+Good: Have a poker planing
+Bad: UserStory doesn't have any issues
+
+2. Bijlmer Chronicles
+Good: Following FDND template epic->userStory->Issue
+Bad: epics and userStoryes in one table and naming of Issues some of then with Upper case and some of with lower 
+
+3. Digital Proof Empowerment
+Good: Following all FDND agreement 
+Bad: Related user story in Epic might be sorted just with # (#219)
+
+4. FDND component library
+Good: Following FDND template epic->userStory->issue 
+Bad: Long naming for user story and poker planing 
 
 5. FootGard
 Good: Improved EPIC descriptions
 Bad: Still need to sort out the order of epics > user stories > tasks
+
+6. Nebulaxplorer
+Good: Description of epic
+Bad: user story does't have issues 
+
+7. Toolgankelijkheid
+Good: progress in epic description
+Bad: User stories doesn't have issues, some US doesn't have poker planing
