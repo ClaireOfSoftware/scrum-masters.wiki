@@ -80,3 +80,8 @@ The standups went well, however not all teams showed up.
 ### Conclusion 07/05
 
 Standups went well. Half the team of BijlmerChronicles showed up which is an improvement. 
+
+### Conclusion 13/05
+
+Stendups went well. Ilias tryed first time to manage stand by himslef, It went not bad. 
+Project boards of most teams didn't fully follow FDND agreement. 
