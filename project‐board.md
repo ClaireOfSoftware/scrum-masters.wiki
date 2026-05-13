@@ -67,7 +67,7 @@ Good: Looks better, using poker planning, better description and the right order
 Bad: Not all issues follow the above
 
 
-**Wednesday 06/05**
+**Wednesday 13/05**
 
 5. FootGard
 Good: Improved EPIC descriptions
