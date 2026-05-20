@@ -107,8 +107,7 @@ Good: Overall looks good with poker planning etc
 Bad: Still have to fix no structure in naming issues (upper case and lower case, pick one) Also they said they did a sprint planning but only had 1 task in todo and a lot in progress that had already been finished last sprint. Need to do a better sprint planning. 
 
 3. Digital Proof Empowerment
-Good: 
-Bad: 
+Ik kon het project-board niet zien omdat ik een error krijg zodra ik de link open. Ook hadden zei geen laptop mee om ernaar te kunnen kijken.
 
 4. FDND component library
 Good: 
