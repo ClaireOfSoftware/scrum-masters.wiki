@@ -95,3 +95,33 @@ Bad: user story does't have issues
 7. Toolgankelijkheid
 Good: progress in epic description
 Bad: User stories doesn't have issues, some US doesn't have poker planing
+
+
+**Wednesday 20/05**
+1. AdConnect
+Good: Overal looks good
+Bad: UserStory still doesn't connect correctly to other tasks
+
+2. Bijlmer Chronicles
+Good: Overall looks good with poker planning etc
+Bad: Still have to fix no structure in naming issues (upper case and lower case, pick one) Also they said they did a sprint planning but only had 1 task in todo and a lot in progress that had already been finished last sprint. Need to do a better sprint planning. 
+
+3. Digital Proof Empowerment
+Good: 
+Bad: 
+
+4. FDND component library
+Good: 
+Bad: 
+
+5. FootGard
+Good: 
+Bad: 
+
+6. Nebulaxplorer
+Good: 
+Bad: 
+
+7. Toolgankelijkheid
+Good: 
+Bad: 
