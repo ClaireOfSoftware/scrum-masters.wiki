@@ -114,8 +114,8 @@ Good:
 Bad: 
 
 5. FootGard
-Good: 
-Bad: 
+Good: Werken met goede labels
+Bad: Still need to sort out the order of epics > user stories > tasks
 
 6. Nebulaxplorer
 Good: 
