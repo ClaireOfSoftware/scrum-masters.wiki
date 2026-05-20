@@ -89,5 +89,4 @@ Project boards of most teams didn't fully follow FDND agreement.
 
 ### Conclusion 20/05
 
-Stendups went well. Ilias tryed first time to manage stand by himslef, It went not bad. 
-Project boards of most teams didn't fully follow FDND agreement. 
+During the standups the fire alarm went off and took half an hour before we could go back inside the building. I reordered the schedule and shared it in the FDND agency teams channel and from there on the Standups went well again. I took a look at the project-boards, most looked well. Some I had to repeat the same feedback from last time. 
