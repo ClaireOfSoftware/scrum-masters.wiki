@@ -85,3 +85,9 @@ Standups went well. Half the team of BijlmerChronicles showed up which is an imp
 
 Stendups went well. Ilias tryed first time to manage stand by himslef, It went not bad. 
 Project boards of most teams didn't fully follow FDND agreement. 
+
+
+### Conclusion 20/05
+
+Stendups went well. Ilias tryed first time to manage stand by himslef, It went not bad. 
+Project boards of most teams didn't fully follow FDND agreement. 
