@@ -122,5 +122,5 @@ Good: structure
 Bad: user story does't have sub-issues 
 
 7. Toolgankelijkheid
-Good: 
-Bad: 
+Good: Poker-planned all user stories
+Bad: Not all User stories have sub-issues
