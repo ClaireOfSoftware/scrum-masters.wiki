@@ -20,7 +20,7 @@ _2. Adjust the schedule with 5 minutes between each team (completed)_
 
 _3. take a look into the project-board of Nebula Xplorer and give feedback (completed: https://github.com/fdnd-agency/nebulaxplorer/issues/385)_
 
-_4. Approach Bijlmerchronicles in the next stand-up to adress their absence on thursdays and attempt to find a solution without including other parties_
+_4. Approach Bijlmerchronicles in the next stand-up to adress their absence on thursdays and attempt to find a solution without including other parties (completed)_
 
 _5. Discuss arranging assigned seating with teachers_
 
@@ -60,7 +60,7 @@ There are multiple people that can't find or have acces to the Teams channel cau
 BijlmerChronicles: Team is not taking responsibility. Alun did show up at the daily stand-up. Rick didn't join the call. They have no clear communication with their teammate Mehmet. And Johan has no access to teams. They communicate over Instagram with each other. They did not take our warning seriously. That's why we'll involve teachers to look into this problem. 
 
 1. Gather everyone with Teams problems to try solve them not seeing the call.
-2. Talk with teachers about BijlmerChronicles. 
+2. Talk with teachers about BijlmerChronicles (completed) 
 3. After speaking with Justus, we have the abbility to change the table setting to improve the work environment. 
 
 
@@ -81,6 +81,7 @@ The standups went well, however not all teams showed up.
 
 Standups went well. Half the team of BijlmerChronicles showed up which is an improvement. 
 
+
 ### Conclusion 13/05
 
 Stendups went well. Ilias tryed first time to manage stand by himslef, It went not bad. 
@@ -90,3 +91,10 @@ Project boards of most teams didn't fully follow FDND agreement.
 ### Conclusion 20/05
 
 During the standups the fire alarm went off and took half an hour before we could go back inside the building. I reordered the schedule and shared it in the FDND agency teams channel and from there on the Standups went well again. I took a look at the project-boards, most looked well. Some I had to repeat the same feedback from last time. 
+
+_1. Get access to FDND component library project-board (completed)_
+
+
+### Conclusion 21/05
+
+Stand-ups went well with the people that showed up. Quite some people didn't sadly. 
