@@ -97,4 +97,7 @@ _1. Get access to FDND component library project-board (completed)_
 
 ### Conclusion 21/05
 
-Stand-ups went well with the people that showed up. Quite some people didn't sadly. 
+Stand-ups went well with the people that showed up. Quite some people didn't sadly.
+
+### Conclusion 22/05 
+The stand-up went well, but 3 teams did not come and did not inform
