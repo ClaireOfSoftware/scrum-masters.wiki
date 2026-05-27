@@ -153,4 +153,4 @@ Bad: some descriptions should be in sub-issue
 
 7. Toolgankelijkheid
 Good: Poker-planned all user stories
-Bad: Still not all User stories have sub-issues
+Bad: Still not all User stories have sub-issues and some descriptions don't align with our guidelines
