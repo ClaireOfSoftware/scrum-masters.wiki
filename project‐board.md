@@ -124,3 +124,13 @@ Bad: user story does't have sub-issues
 7. Toolgankelijkheid
 Good: Poker-planned all user stories
 Bad: Not all User stories have sub-issues
+
+**Wednesday 27/05**
+
+1.AdConnect
+Good: Overal looks good
+Bad: UserStory still doesn't connect correctly to other tasks
+
+2. Bijlmer Chronicles
+Good: Following FDND template epic->userStory->Issue
+Bad: epics and userStoryes in one table and naming of Issues some of then with Upper case and some of with lower 
