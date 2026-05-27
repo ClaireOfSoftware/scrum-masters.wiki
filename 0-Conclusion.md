@@ -101,3 +101,6 @@ Stand-ups went well with the people that showed up. Quite some people didn't sad
 
 ### Conclusion 22/05 
 The stand-up went well, but 3 teams did not come and did not inform
+
+### Conclusion 27/05
+
