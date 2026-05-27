@@ -146,3 +146,7 @@ Bad: Should do poker planning
 5. FootGard
 Good: Werken met goede labels
 Bad: Still need to sort out the order of epics > user stories > tasks
+
+6. Nebulaxplorer
+Good: structure
+Bad: some descriptions should be in sub-issue
