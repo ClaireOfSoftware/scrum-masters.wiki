@@ -142,3 +142,7 @@ Bad: Ravi has nothing assigned to him yet.
 4. FDND Component Library
 Good: Looking way better
 Bad: Should do poker planning
+
+5. FootGard
+Good: Werken met goede labels
+Bad: Still need to sort out the order of epics > user stories > tasks
