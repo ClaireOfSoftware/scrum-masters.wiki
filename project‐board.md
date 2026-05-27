@@ -134,3 +134,7 @@ Bad: UserStory still doesn't connect correctly to other tasks
 2. Bijlmer Chronicles
 Good: Following FDND template epic->userStory->Issue
 Bad: epics and userStoryes in one table and naming of Issues some of then with Upper case and some of with lower 
+
+3. Digital Proof Empowerment
+Good: Poker planning, good description and order of sub-issues. 
+Bad: Ravi has nothing assigned to him yet. 
