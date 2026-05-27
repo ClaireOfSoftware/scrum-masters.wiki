@@ -138,3 +138,7 @@ Bad: epics and userStoryes in one table and naming of Issues some of then with U
 3. Digital Proof Empowerment
 Good: Poker planning, good description and order of sub-issues. 
 Bad: Ravi has nothing assigned to him yet. 
+
+4. FDND Component Library
+Good: Looking way better
+Bad: Should do poker planning
