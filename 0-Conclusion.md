@@ -103,4 +103,5 @@ Stand-ups went well with the people that showed up. Quite some people didn't sad
 The stand-up went well, but 3 teams did not come and did not inform
 
 ### Conclusion 27/05
+Stand up went well. Some students does not have Teams. Project-boards are mess and most of the teams doesn't follow FDND template. 
 
