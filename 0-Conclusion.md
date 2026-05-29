@@ -105,3 +105,12 @@ The stand-up went well, but 3 teams did not come and did not inform
 ### Conclusion 27/05
 Stand up went well. Some students does not have Teams. Project-boards are mess and most of the teams doesn't follow FDND template. 
 
+### Conclusion 28/05
+Stand ups went well. One of the students did sadly get a panic attack during the stand up where we tried to help out. 
+
+### Conclusion 29/05
+Stand ups went well. I did get a lot of responses on working on new issue, design system or testing. I had to aslk them to figure out which new issue, which part of the design system and which type of testing they're going to do. 
+
+
+
+
