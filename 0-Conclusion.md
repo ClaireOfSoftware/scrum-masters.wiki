@@ -38,7 +38,7 @@ Toolgankelijk: has to work with poker-planning
 
 **_To do:_**
 
-_1. Approach Bijlmerchronicles in next monday to adress their absence on thursdays and attempt to find a solution without including other parties
+_1. Approach Bijlmerchronicles in next monday to adress their absence on thursdays and attempt to find a solution without including other parties (completed)
 
 _2. Advise Toolgankelijk to use poker-planning (completed)_
 
