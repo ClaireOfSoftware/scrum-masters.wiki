@@ -178,7 +178,7 @@ Bad: Still need to sort out the order of epics > user stories > tasks
 
 6. Nebulaxplorer
 Good: structure
-Bad: some descriptions should be in sub-issue
+Bad: Still not using sub-issues in user stories
 
 7. Toolgankelijkheid
 Good: Poker-planned all user stories
