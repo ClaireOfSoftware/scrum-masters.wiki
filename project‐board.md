@@ -166,12 +166,11 @@ Good: Looks way better than before, naming issues are better since they changed 
 Bad: Only thing that's not going well is their sprint planning. They once again barely have any issues planned for the sprint. First they had 1 issue, now 3. It's getting better but needs still a big step to improve. 
 
 3. Digital Proof Empowerment
-Good: Poker planning, good description and order of sub-issues. 
-Bad: Ravi has nothing assigned to him yet. 
+Didn't show up 
 
 4. FDND Component Library
-Good: Looking way better
-Bad: Should do poker planning
+Good: Really improved the project-board and started with poker planning
+Bad: Only the user stories should be poker planned and too many issues are planned.
 
 5. FootGard
 Good: Werken met goede labels
