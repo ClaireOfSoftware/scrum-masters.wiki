@@ -154,3 +154,33 @@ Bad: some descriptions should be in sub-issue
 7. Toolgankelijkheid
 Good: Poker-planned all user stories
 Bad: Still not all User stories have sub-issues and some descriptions don't align with our guidelines
+
+
+**Wednesday 03/06**
+
+1.AdConnect
+Looks good, new issues follow the conventions. 
+
+2. Bijlmer Chronicles
+Good: Following FDND template epic->userStory->Issue
+Bad: epics and userStoryes in one table and naming of Issues some of then with Upper case and some of with lower 
+
+3. Digital Proof Empowerment
+Good: Poker planning, good description and order of sub-issues. 
+Bad: Ravi has nothing assigned to him yet. 
+
+4. FDND Component Library
+Good: Looking way better
+Bad: Should do poker planning
+
+5. FootGard
+Good: Werken met goede labels
+Bad: Still need to sort out the order of epics > user stories > tasks
+
+6. Nebulaxplorer
+Good: structure
+Bad: some descriptions should be in sub-issue
+
+7. Toolgankelijkheid
+Good: Poker-planned all user stories
+Bad: Still not all User stories have sub-issues and some descriptions don't align with our guidelines
