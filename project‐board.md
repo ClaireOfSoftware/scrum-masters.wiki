@@ -162,8 +162,8 @@ Bad: Still not all User stories have sub-issues and some descriptions don't alig
 Looks good, new issues follow the conventions. 
 
 2. Bijlmer Chronicles
-Good: Following FDND template epic->userStory->Issue
-Bad: epics and userStoryes in one table and naming of Issues some of then with Upper case and some of with lower 
+Good: Looks way better than before, naming issues are better since they changed it to upper case. 
+Bad: Only thing that's not going well is their sprint planning. They once again barely have any issues planned for the sprint. First they had 1 issue, now 3. It's getting better but needs still a big step to improve. 
 
 3. Digital Proof Empowerment
 Good: Poker planning, good description and order of sub-issues. 
