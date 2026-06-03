@@ -111,6 +111,6 @@ Stand ups went well. One of the students did sadly get a panic attack during the
 ### Conclusion 29/05
 Stand ups went well. I did get a lot of responses on working on new issue, design system or testing. I had to aslk them to figure out which new issue, which part of the design system and which type of testing they're going to do. 
 
-
-
+### Conclusion 03/06
+Over all the stand ups went fine. Did struggle a little with Nebula Xplorer disagreeing with the FDND project-board guidelines which was difficult to convince them to follow them anyways. 
 
