@@ -177,9 +177,8 @@ Good: Werken met goede labels
 Bad: Still need to sort out the order of epics > user stories > tasks
 
 6. Nebulaxplorer
-Good: structure
+Good: Structure
 Bad: Still not using sub-issues in user stories
 
 7. Toolgankelijkheid
-Good: Poker-planned all user stories
-Bad: Still not all User stories have sub-issues and some descriptions don't align with our guidelines
+Their cleaning up their project-board to make ready for the handover. For that reason no sprint planning has been done.
