@@ -115,4 +115,7 @@ Stand ups went well. I did get a lot of responses on working on new issue, desig
 Over all the stand ups went fine. Did struggle a little with Nebula Xplorer disagreeing with the FDND project-board guidelines which was difficult to convince them to follow them anyways. 
 
 ### Conclusion 04/06
-Over all the stand ups went fine. A lot of CMD students couldn't come because of their meeting with studies. Lot of students are making time for their deadline and not really for the project. The ones that do work on their their project, are already cleaning up the project for the handover. 
+Over all the stand ups went fine. A lot of CMD students couldn't come because of their meeting with studies. Lot of students are making time for their deadline and not really for the project. The ones that do work on their their project, are already cleaning up the project for the handover.
+
+### Conclusion 05/06
+Over all the stand ups went fine. Nothing special happened, most worked on their evidence.
