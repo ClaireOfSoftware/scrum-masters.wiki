@@ -202,6 +202,6 @@ The amount of tasks has been reduced for the upcoming sprint that gives a better
 
 
 6. Nebulaxplorer
-
+Still has to work on the handover
 
 7. Toolgankelijkheid
