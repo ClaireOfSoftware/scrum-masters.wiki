@@ -199,7 +199,7 @@ Looks good now, does need to work on the handover
 The amount of tasks has been reduced for the upcoming sprint that gives a better overview. Still need to begin with the handover.
 
 5. FootGard
-
+I checked with each teammate what issue their working on and gave them personal feedback on how to sort out their issue with sub-issues. Has to work on the handover aswel 
 
 6. Nebulaxplorer
 Still has to work on the handover
