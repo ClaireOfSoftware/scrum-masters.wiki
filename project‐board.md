@@ -190,7 +190,7 @@ Their cleaning up their project-board to make ready for the handover. For that r
 Needs to make it ready for handover
 
 2. Bijlmer Chronicles
-
+Needs to make a handover and again does not plan ahead which tasks upcoming sprint they'll finish. 
 
 3. Digital Proof Empowerment
 
