@@ -182,3 +182,26 @@ Bad: Still not using sub-issues in user stories
 
 7. Toolgankelijkheid
 Their cleaning up their project-board to make ready for the handover. For that reason no sprint planning has been done.
+
+
+**Wednesday 10/06**
+
+1.AdConnect
+Needs to make it ready for handover
+
+2. Bijlmer Chronicles
+
+
+3. Digital Proof Empowerment
+
+
+4. FDND Component Library
+
+
+5. FootGard
+
+
+6. Nebulaxplorer
+
+
+7. Toolgankelijkheid
