@@ -193,7 +193,7 @@ Needs to make it ready for handover
 Needs to make a handover and again does not plan ahead which tasks upcoming sprint they'll finish. 
 
 3. Digital Proof Empowerment
-
+Looks good now, does need to work on the handover
 
 4. FDND Component Library
 
