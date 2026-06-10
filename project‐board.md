@@ -205,3 +205,4 @@ I checked with each teammate what issue their working on and gave them personal 
 Still has to work on the handover
 
 7. Toolgankelijkheid
+Already cleared out their project-board ready for the handover. 
