@@ -196,7 +196,7 @@ Needs to make a handover and again does not plan ahead which tasks upcoming spri
 Looks good now, does need to work on the handover
 
 4. FDND Component Library
-
+The amount of tasks has been reduced for the upcoming sprint that gives a better overview. Still need to begin with the handover.
 
 5. FootGard
 
