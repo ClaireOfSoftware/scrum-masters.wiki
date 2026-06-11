@@ -119,3 +119,6 @@ Over all the stand ups went fine. A lot of CMD students couldn't come because of
 
 ### Conclusion 05/06
 Over all the stand ups went fine. Nothing special happened, most worked on their evidence.
+
+### Conclusion 10/06
+Standups went fine, advised everyone to start with handover and to clean up their project-board.
