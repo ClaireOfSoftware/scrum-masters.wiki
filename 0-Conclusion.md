@@ -122,3 +122,6 @@ Over all the stand ups went fine. Nothing special happened, most worked on their
 
 ### Conclusion 10/06
 Standups went fine, advised everyone to start with handover and to clean up their project-board.
+
+### Conclusion 12/06
+Standups went fine but a lot of people didn't show. I asked everyone how it's going with their handover and project-board to make sure they remember to do so. This was the final standup for FDND agency.
